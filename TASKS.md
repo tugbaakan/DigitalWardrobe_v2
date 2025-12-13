@@ -10,7 +10,7 @@ Based on the Project Requirements Document (`pr.md`)
 
 | # | Task | Description | Status |
 |---|------|-------------|--------|
-| 1.1 | Project Setup | Create Android project with Kotlin, configure Gradle, set min SDK to API 26+ | ⬜ |
+| 1.1 | Project Setup | Create Android project with Kotlin, configure Gradle, set min SDK to API 26+ | ✅ |
 | 1.2 | Supabase Integration | Set up Supabase project, add `supabase-kt` SDK, configure dependencies | ⬜ |
 | 1.3 | Supabase Authentication Setup | Configure Email/Password authentication in Supabase Dashboard | ⬜ |
 | 1.4 | Login Screen UI | Design and implement login screen following Material Design | ⬜ |
@@ -91,12 +91,12 @@ Based on the Project Requirements Document (`pr.md`)
 
 | Phase | Task Count | Completed |
 |-------|------------|-----------|
-| Phase 1: Setup & Authentication | 8 tasks | 0/8  |
+| Phase 1: Setup & Authentication | 8 tasks | 1/8  |
 | Phase 2: Image Capture & Storage | 11 tasks | 0/11  |
 | Phase 3: AI Core Integration | 8 tasks | 0/8 |
 | Phase 4: Visualization & Logic | 9 tasks | 0/9 |
 | Phase 5: Testing & Launch | 10 tasks | 0/10 |
-| **Total** | **46 tasks** | **0/46** |
+| **Total** | **46 tasks** | **1/46** |
 
 ---
 
